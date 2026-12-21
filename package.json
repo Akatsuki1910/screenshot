@@ -15,11 +15,11 @@
     "html2canvas": "^1.4.1"
   },
   "devDependencies": {
-    "@types/chrome": "^0.3.9",
-    "@types/node": "^26.6.11",
-    "sass": "^1.108.2",
-    "typescript": "^7.0.2",
-    "vite": "^8.4.0"
+    "@types/chrome": "^0.3.10",
+    "@types/node": "^26.6.12",
+    "sass": "^2.1.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
   },
   "homepage": "https://akatsuki1910.github.io/screenshot/",
   "repository": {
